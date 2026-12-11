@@ -20,13 +20,17 @@ ADÜ AR Map’in bir uygulama sunucusu yoktur. Uygulama, konum koordinatlarını
 
 ## Artırılmış gerçeklik hizmetleri
 
-Android’de uygulama **Google Play Hizmetleri for AR’ı (ARCore)** kullanır. Google, bu hizmetin artırılmış gerçeklik özelliklerini sağlamak için kamera, hassas konum ve kullanım bilgileri gibi verileri işleyebileceğini açıklar. iOS’ta artırılmış gerçeklik görüntüsü için **Apple ARKit** kullanılır. Platform hizmetlerinin veri işleme ve saklama uygulamaları, ilgili sağlayıcının politikalarına tabidir. [Google Play Hizmetleri for AR gizlilik bilgisi](https://support.google.com/ar/answer/12148145?hl=tr) · [Apple Gizlilik Politikası](https://www.apple.com/tr/legal/privacy/)
+**Android:** ADÜ AR Map, Google tarafından sağlanan **Google Play Hizmetleri for AR’ı (ARCore)** kullanır. Android sürümündeki ARCore özelliğinin kullanımı [Google Hizmet Şartları](https://policies.google.com/terms?hl=tr) ve [Google Gizlilik Politikası](https://policies.google.com/privacy?hl=tr) kapsamındadır.
+
+Google, standart ARCore kullanımı sırasında hesap veya cihaz tanımlayıcıları, uygulama ve ARCore kullanım bilgileri ile performans ve tanılama verileri topladığını belirtir. ADÜ AR Map, ARCore’un Cloud Anchors veya Geospatial API özelliklerini kullanmaz. Uygulamanın yönlendirme için cihazda kullandığı konum ve kamera bilgileri yayıncıya gönderilmez. [Google’ın ARCore veri güvenliği açıklaması](https://developers.google.com/ar/develop/play-safety-label?hl=tr)
+
+**iOS:** ADÜ AR Map, canlı kamera görüntüsü üzerinde yön okunu göstermek için **Apple ARKit** kullanır. Konum, yön ve mesafe hesapları cihazda yapılır.
 
 ## İzinler ve cihazda kalan bilgiler
 
-Kamera ve konum erişimi, telefonunuzun izin ayarlarıyla yönetilir. İzinleri istediğiniz zaman geri çekebilirsiniz. Kamera izni olmadan artırılmış gerçeklik görünümü, konum izni olmadan yön ve mesafe hesabı kullanılamaz.
+Kamera ve konuma erişim, telefonunuzun işletim sistemi izinleriyle sınırlandırılır. İzinleri telefonunuzun ayarlarından istediğiniz zaman geri çekebilirsiniz. Kamera izni olmadan artırılmış gerçeklik görünümü, konum izni olmadan yön ve mesafe hesabı kullanılamaz.
 
-Uygulama, izin isteme durumuna ilişkin tercihleri cihazda tutabilir. Seçilen hedefin adı, hesaplanan mesafe ve konum doğruluğu gibi bilgiler cihazdaki teknik günlüklerde yer alabilir. Uygulama bu günlükleri yayıncıya göndermez. Yerel uygulama tercihlerini uygulamayı kaldırarak veya telefonunuz destekliyorsa uygulama verilerini temizleyerek silebilirsiniz.
+Uygulama, izin isteme durumuna ilişkin tercihleri cihazda tutabilir. Seçilen hedefin adı, hesaplanan mesafe ve konum doğruluğu gibi bilgiler cihazdaki teknik günlüklerde yer alabilir. Bu günlüklerin cihazda tutulma süresi, işletim sisteminin günlük yönetimine bağlıdır. Yayıncı bu günlüklerin bir kopyasını almaz veya arşivlemez. Yerel uygulama tercihlerini uygulamayı kaldırarak veya telefonunuz destekliyorsa uygulama verilerini temizleyerek silebilirsiniz.
 
 ## İletişim
 
